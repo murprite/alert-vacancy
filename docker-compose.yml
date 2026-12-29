@@ -1,0 +1,14 @@
+name: vacancy-bot
+services:
+  bot:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
+    volumes:
+      - bot_data:/opt/bot/data
+      - bot_logs:/opt/bot/logs
+volumes:
+  bot_data:
+  bot_logs:

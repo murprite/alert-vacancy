@@ -1,0 +1,9 @@
+*
+!app/
+!app/**
+!migrations/
+!migrations/**
+!requirements.txt
+**/__pycache__/
+**/*.session*
+**/.env*
